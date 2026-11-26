@@ -18,6 +18,7 @@
     "bug_fixes.MechanicalMixerBlockEntityMixin",
     "bug_fixes.PloughMovementBehaviourMixin",
     "bug_fixes.RuntimeDataGeneratorMixin",
+    "bug_fixes.SmartObserverBlockEntityMixin",
     "bug_fixes.TrackNodeLocationMixin",
     "bug_fixes.clearable.ArmBlockEntityMixin",
     "bug_fixes.clearable.BasinBlockEntityMixin",
