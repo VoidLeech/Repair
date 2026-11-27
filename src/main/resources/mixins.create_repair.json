@@ -94,6 +94,7 @@
     "crash_fixes.ServerboundConfigPacketMixin",
     "crash_fixes.StateChangingBehaviorMixin",
     "crash_fixes.StationBlockEntityMixin",
+    "crash_fixes.TrainRelocationPacketMixin",
     "optimization.FunnelBlockEntityMixin",
     "optimization.InvManipulationBehaviourMixin",
     "optimization.ItemHelperMixin",
