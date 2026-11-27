@@ -6,6 +6,7 @@
   "refmap": "mixins.create_repair.refmap.json",
   "plugin": "ch.voidlee.repair.mixin.RepairMixinPlugin",
   "mixins": [
+    "DeskBellBlockEntityMixin",
     "accessor.BrassTunnelBlockEntityAccessor",
     "accessor.ItemStackHandlerAccessor",
     "accessor.ToolboxInventoryAccessor",
