@@ -80,6 +80,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix a mod-loading crash when using the latest version of Journeymap](https://github.com/Creators-of-Create/Create/commit/e9228da2e8befb698fbe2591373a517a30723280) (Thanks, IThundxr!)
 - [ ] [Fix crash when train in train relocation packet doesn't actually exist](https://github.com/Creators-of-Create/Create/pull/10721) (Thanks, TheLivan!)
 - [ ] [Fix crash when requesting a negative amount of items via CC:Tweaked](https://github.com/Creators-of-Create/Create/pull/10277) (Thanks, tizu69!)
+- [ ] [Fix crash in stock keeper menu when nbt of items in hotbar is changed](https://github.com/Creators-of-Create/Create/pull/10471) (Thanks, akimakinai!)
 - [x] [REGISTRATE] [Fix bucket- or block-less fluids crashing when requesting their bucket/block](https://github.com/tterrag1098/Registrate/commit/2fd7712817b10c0d9a218301235894ce8148edff) (Thanks, tterrag1098!)
 - [x] [PONDER] [Fix thread-unsafe keybind access, including log spam when Ponder keybind is unbound](https://github.com/Creators-of-Create/Ponder/commit/551790b9363e1d5c01f48fd21b37b00c775484ff) (Thanks, IThundxr!)
 - [x] [PONDER] [Fix services being susceptible to not loading correctly](https://github.com/Creators-of-Create/Ponder/pull/82)
