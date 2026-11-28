@@ -5,6 +5,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 
 ## Optimizations
 - [x] [Significantly optimize Funnel extraction and MountedItemStorageWrapper](https://github.com/Creators-of-Create/Create/issues/9706) (Thanks, PoppyBlossom!)
+- [x] [Prevent ladders from being split into multiple meshes when assembled in contraptions](https://github.com/Creators-of-Create/Create/commit/25c625dfb8ff8e3fb9cad5ff5deb39ebc1fa202a) (Thanks, Jozufozu!)
 
 ## Visual Fixes
 - [x] [Correct the spelling of "Assember"](https://github.com/Creators-of-Create/Create/pull/9652) (Thanks, PoppyBlossom!)
@@ -13,9 +14,9 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix emissive textures in copycats](https://github.com/Creators-of-Create/Create/issues/9675) (Thanks, IThundxr!)
 - [x] [Fix the Encased Fan shaft's texture being rotated incorrectly](https://github.com/Creators-of-Create/Create/commit/ecbb4f20db4cd5224416b6415d384363af288543) (Thanks, IThundxr!)
 - [x] [Fix upright item renderers using per-tick position instead of camera position](https://github.com/Creators-of-Create/Create/pull/9942)
-- [x] [Prevent ladders from being split into multiple meshes when assembled in contraptions](https://github.com/Creators-of-Create/Create/commit/25c625dfb8ff8e3fb9cad5ff5deb39ebc1fa202a) (Thanks, Jozufozu!)
 - [x] [Fix hand crank rotation visuals](https://github.com/Creators-of-Create/Create/pull/8828) (Thanks, nopeless!)
 - [x] [Use getOnPos instead of blockPosition for turntable](https://github.com/Creators-of-Create/Create/commit/04d39f715bfca4888a68992fd0a580e7c5303b0e) (Thanks, IThundxr!)
+- [ ] [Fix seat position of fish & train hat of Cod](https://github.com/Creators-of-Create/Create/pull/10143) (Thanks, JensenJ!)
 
 ## Recipe Tweaks
 - [x] [Adjust the Clay crushing recipe to always give 4 clay balls](https://github.com/Creators-of-Create/Create/commit/2533d6933eed770f6d91de53c8f67b8a9633d24c) (Thanks, IThundxr!)
@@ -91,7 +92,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Remove limit on Mixer processing time](https://github.com/Creators-of-Create/Create/pull/10022) (Thanks, AyOhEe!)
 - [x] [Allow Rabbits to wear Conductor/Stock Keeper Hats](https://github.com/VoidLeech/Repair/pull/13) (Thanks, Allmoz!)
 
-## Dupes Fixed
+## Exploits Fixed
 - [x] [Fix a dupe when breaking a Postbox while its menu is open](https://github.com/Creators-of-Create/Create/pull/9802) (Thanks, techno-sam!)
 - [x] [Fix a dupe with the Schematicannon ignoring BlockEntity item requirements](https://github.com/Creators-of-Create/Create/issues/9511) (Thanks, IThundxr!)
 - [x] [Fix a dupe with the Deployer](https://github.com/Creators-of-Create/Create/commit/dd133f667969870dd6e9b96395097ac93cd91ced) (Thanks, IThundxr!)

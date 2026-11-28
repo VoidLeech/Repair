@@ -1,4 +1,4 @@
-package ch.voidlee.repair.mixin;
+package ch.voidlee.repair.mixin.bug_fixes;
 
 import com.simibubi.create.content.redstone.deskBell.DeskBellBlockEntity;
 import com.simibubi.create.foundation.blockEntity.SmartBlockEntity;
