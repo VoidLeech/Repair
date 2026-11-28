@@ -10,6 +10,7 @@
     "accessor.ItemStackHandlerAccessor",
     "accessor.ToolboxInventoryAccessor",
     "bug_fixes.AttributeFilterMenuMixin",
+    "bug_fixes.BeltFunnelInteractionHandlerMixin",
     "bug_fixes.ConnectivityHandlerMixin",
     "bug_fixes.DeskBellBlockEntityMixin",
     "bug_fixes.EntityMixin",

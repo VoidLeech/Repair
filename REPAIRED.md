@@ -64,6 +64,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix placed shulker boxes always being empty to smart observers](https://github.com/Creators-of-Create/Create/pull/10026)
 - [ ] [Fix desk bell staying powered when unloaded](https://github.com/Creators-of-Create/Create/pull/10151) (Thanks, JensenJ!)
 - [ ] [Fix pasting coords with spaces into the shift-accessed schematic input screen](https://github.com/Creators-of-Create/Create/pull/10696) (Thanks, TheLivan!)
+- [ ] [Fix high-speed belt funnel insertions into vaults not blocking properly](https://github.com/Creators-of-Create/Create/pull/9891) (Thanks, Apertyotis!)
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
 
 ## Crashes Fixed
