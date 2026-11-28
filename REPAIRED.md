@@ -6,6 +6,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 ## Optimizations
 - [x] [Significantly optimize Funnel extraction and MountedItemStorageWrapper](https://github.com/Creators-of-Create/Create/issues/9706) (Thanks, PoppyBlossom!)
 - [x] [Prevent ladders from being split into multiple meshes when assembled in contraptions](https://github.com/Creators-of-Create/Create/commit/25c625dfb8ff8e3fb9cad5ff5deb39ebc1fa202a) (Thanks, Jozufozu!)
+- [ ] [Optimize glue around explosions](https://github.com/Creators-of-Create/Create/commit/e0e17d31dc4b1f4845067c5aaed960c7ef931003) (Thanks, IThundxr!)
 
 ## Visual Fixes
 - [x] [Correct the spelling of "Assember"](https://github.com/Creators-of-Create/Create/pull/9652) (Thanks, PoppyBlossom!)

@@ -103,6 +103,7 @@
     "optimization.FunnelBlockEntityMixin",
     "optimization.InvManipulationBehaviourMixin",
     "optimization.ItemHelperMixin",
+    "optimization.SuperGlueEntityMixin",
     "optimization.mounted_storage.CombinedInvWrapperMixin",
     "optimization.mounted_storage.MountedItemStorageWrapperMixin",
     "tweaks.ContraptionMixin",
