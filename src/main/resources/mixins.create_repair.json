@@ -92,6 +92,7 @@
     "crash_fixes.DisplayLinkPeripheralMixin",
     "crash_fixes.FluidBuilderMixin",
     "crash_fixes.LecternControllerBlockEntityMixin",
+    "crash_fixes.RedstoneRequesterPeripheralMixin",
     "crash_fixes.RotationPropagatorMixin",
     "crash_fixes.ServerboundConfigPacketMixin",
     "crash_fixes.StateChangingBehaviorMixin",
