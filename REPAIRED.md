@@ -88,6 +88,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [PONDER] [Fix services being susceptible to not loading correctly](https://github.com/Creators-of-Create/Ponder/pull/82)
 - [x] [PONDER] [Fix String-valued configs crashing when modified](https://github.com/Creators-of-Create/Ponder/pull/77) (Thanks, LIUKRAST and zelophed!)
 - [x] [PONDER] [Make connected texture system thread-safe](https://github.com/Creators-of-Create/Ponder/commit/89819291b726708d119b118dea01667eae0b64c9) (Thanks, zelophed!)
+- [ ] [PONDER] [Fix crash caused by off-thread fetching of fonts](https://github.com/Creators-of-Create/Ponder/commit/c2ce0e20ce8938b325f12ccf5eaacb2595ccef49) (Thanks, IThundxr!)
 
 ## Tweaks
 - [x] [Allow any block tagged `#create:seats` to be used as a seat on contraptions](https://github.com/Creators-of-Create/Create/pull/9907) (Thanks, ashbillzw!)
