@@ -59,6 +59,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix packager voiding boxes when requested amount is 0](https://github.com/Creators-of-Create/Create/pull/10426)
 - [ ] [Fix increased train camera distance persisting into other worlds](https://github.com/Creators-of-Create/Create/issues/3404)
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
+- [ ] Fix BlockEntities failing to load when their advancement owner UUID is stored as an NBT list instead of an int array
 
 ## Crashes Fixed
 - [x] [Fix a crash when filling a Cauldron with a Spout](https://github.com/Creators-of-Create/Create/issues/9843) (Thanks, IThundxr!)
