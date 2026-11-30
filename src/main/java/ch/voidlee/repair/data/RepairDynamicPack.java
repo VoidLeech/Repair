@@ -516,10 +516,14 @@ public class RepairDynamicPack extends DynamicPack {
     private void fixNeapolitanCompat() {
         new Builder<>("compat/neapolitan/milk_bottle", EmptyingRecipe::new)
                 .require(Mods.NEA, "milk_bottle")
-                .output(ForgeMod.MILK.get(), 250)
+                .output(ForgeMod.MILK.get(), bottleAmount())
                 .output(Items.GLASS_BOTTLE)
                 .whenModLoaded(Mods.NEA.getId())
                 .build();
+    }
+
+    private int bottleAmount() {
+        return 250;
     }
 
     private void insertIntoTag(ResourceLocation tag, ResourceLocation itemId, Map<ResourceLocation, Couple<Set<TagEntry>>> tagMap) {

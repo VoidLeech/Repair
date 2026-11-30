@@ -5,6 +5,8 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 
 ## Optimizations
 - [x] [Significantly optimize Funnel extraction and MountedItemStorageWrapper](https://github.com/Creators-of-Create/Create/issues/9706) (Thanks, PoppyBlossom!)
+- [x] [Prevent ladders from being split into multiple meshes when assembled in contraptions](https://github.com/Creators-of-Create/Create/commit/25c625dfb8ff8e3fb9cad5ff5deb39ebc1fa202a) (Thanks, Jozufozu!)
+- [ ] [Optimize glue around explosions](https://github.com/Creators-of-Create/Create/commit/e0e17d31dc4b1f4845067c5aaed960c7ef931003) (Thanks, IThundxr!)
 
 ## Visual Fixes
 - [x] [Correct the spelling of "Assember"](https://github.com/Creators-of-Create/Create/pull/9652) (Thanks, PoppyBlossom!)
@@ -13,9 +15,9 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix emissive textures in copycats](https://github.com/Creators-of-Create/Create/issues/9675) (Thanks, IThundxr!)
 - [x] [Fix the Encased Fan shaft's texture being rotated incorrectly](https://github.com/Creators-of-Create/Create/commit/ecbb4f20db4cd5224416b6415d384363af288543) (Thanks, IThundxr!)
 - [x] [Fix upright item renderers using per-tick position instead of camera position](https://github.com/Creators-of-Create/Create/pull/9942)
-- [x] [Prevent ladders from being split into multiple meshes when assembled in contraptions](https://github.com/Creators-of-Create/Create/commit/25c625dfb8ff8e3fb9cad5ff5deb39ebc1fa202a) (Thanks, Jozufozu!)
 - [x] [Fix hand crank rotation visuals](https://github.com/Creators-of-Create/Create/pull/8828) (Thanks, nopeless!)
 - [x] [Use getOnPos instead of blockPosition for turntable](https://github.com/Creators-of-Create/Create/commit/04d39f715bfca4888a68992fd0a580e7c5303b0e) (Thanks, IThundxr!)
+- [ ] [Fix seat position of fish & train hat of Cod](https://github.com/Creators-of-Create/Create/pull/10143) (Thanks, JensenJ!)
 
 ## Recipe Tweaks
 - [x] [Adjust the Clay crushing recipe to always give 4 clay balls](https://github.com/Creators-of-Create/Create/commit/2533d6933eed770f6d91de53c8f67b8a9633d24c) (Thanks, IThundxr!)
@@ -58,6 +60,12 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix ploughs breaking after extensive use](https://github.com/Creators-of-Create/Create/issues/10669) (Thanks, IThundxr!)
 - [ ] [Fix packager voiding boxes when requested amount is 0](https://github.com/Creators-of-Create/Create/pull/10426)
 - [ ] [Fix increased train camera distance persisting into other worlds](https://github.com/Creators-of-Create/Create/issues/3404)
+- [ ] [Fix filling of stack size-aware capabilities](https://github.com/Creators-of-Create/Create/issues/10350)
+- [ ] [Fix filter inconsistencies with empty filters](https://github.com/Creators-of-Create/Create/pull/9294)
+- [ ] [Fix placed shulker boxes always being empty to smart observers](https://github.com/Creators-of-Create/Create/pull/10026)
+- [ ] [Fix desk bell staying powered when unloaded](https://github.com/Creators-of-Create/Create/pull/10151) (Thanks, JensenJ!)
+- [ ] [Fix pasting coords with spaces into the shift-accessed schematic input screen](https://github.com/Creators-of-Create/Create/pull/10696) (Thanks, TheLivan!)
+- [ ] [Fix high-speed belt funnel insertions into vaults not blocking properly](https://github.com/Creators-of-Create/Create/pull/9891) (Thanks, Apertyotis!)
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
 - [ ] Fix BlockEntities failing to load when their advancement owner UUID is stored as an NBT list instead of an int array
 
@@ -73,11 +81,15 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix a crash when in the screen of a placed Clipboard while >10 blocks away](https://github.com/Creators-of-Create/Create/commit/394073dc1af30b5190504c10a0482cc6e2580703) (Thanks, IThundxr!)
 - [x] [Fix a crash in ItemHelper when comparator updates are triggered through Fabric's transaction API (e.g. with Postboxes)](https://github.com/Creators-of-Create/Create/issues/9785)
 - [x] [Fix a mod-loading crash when using the latest version of Journeymap](https://github.com/Creators-of-Create/Create/commit/e9228da2e8befb698fbe2591373a517a30723280) (Thanks, IThundxr!)
+- [ ] [Fix crash when train in train relocation packet doesn't actually exist](https://github.com/Creators-of-Create/Create/pull/10721) (Thanks, TheLivan!)
+- [ ] [Fix crash when requesting a negative amount of items via CC:Tweaked](https://github.com/Creators-of-Create/Create/pull/10277) (Thanks, tizu69!)
+- [ ] [Fix crash in stock keeper menu when nbt of items in hotbar is changed](https://github.com/Creators-of-Create/Create/pull/10471) (Thanks, akimakinai!)
 - [x] [REGISTRATE] [Fix bucket- or block-less fluids crashing when requesting their bucket/block](https://github.com/tterrag1098/Registrate/commit/2fd7712817b10c0d9a218301235894ce8148edff) (Thanks, tterrag1098!)
 - [x] [PONDER] [Fix thread-unsafe keybind access, including log spam when Ponder keybind is unbound](https://github.com/Creators-of-Create/Ponder/commit/551790b9363e1d5c01f48fd21b37b00c775484ff) (Thanks, IThundxr!)
 - [x] [PONDER] [Fix services being susceptible to not loading correctly](https://github.com/Creators-of-Create/Ponder/pull/82)
 - [x] [PONDER] [Fix String-valued configs crashing when modified](https://github.com/Creators-of-Create/Ponder/pull/77) (Thanks, LIUKRAST and zelophed!)
 - [x] [PONDER] [Make connected texture system thread-safe](https://github.com/Creators-of-Create/Ponder/commit/89819291b726708d119b118dea01667eae0b64c9) (Thanks, zelophed!)
+- [ ] [PONDER] [Fix crash caused by off-thread fetching of fonts](https://github.com/Creators-of-Create/Ponder/commit/c2ce0e20ce8938b325f12ccf5eaacb2595ccef49) (Thanks, IThundxr!)
 
 ## Tweaks
 - [x] [Allow any block tagged `#create:seats` to be used as a seat on contraptions](https://github.com/Creators-of-Create/Create/pull/9907) (Thanks, ashbillzw!)
@@ -87,8 +99,9 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Remove limit on Mixer processing time](https://github.com/Creators-of-Create/Create/pull/10022) (Thanks, AyOhEe!)
 - [x] [Allow Rabbits to wear Conductor/Stock Keeper Hats](https://github.com/VoidLeech/Repair/pull/13) (Thanks, Allmoz!)
 
-## Dupes Fixed
+## Exploits Fixed
 - [x] [Fix a dupe when breaking a Postbox while its menu is open](https://github.com/Creators-of-Create/Create/pull/9802) (Thanks, techno-sam!)
 - [x] [Fix a dupe with the Schematicannon ignoring BlockEntity item requirements](https://github.com/Creators-of-Create/Create/issues/9511) (Thanks, IThundxr!)
 - [x] [Fix a dupe with the Deployer](https://github.com/Creators-of-Create/Create/commit/dd133f667969870dd6e9b96395097ac93cd91ced) (Thanks, IThundxr!)
-- [ ] [Fix dupe in galosphere slab recycling](https://github.com/Creators-of-Create/Create/issues/10546)
+- [ ] [Fix a dupe in galosphere slab recycling](https://github.com/Creators-of-Create/Create/issues/10546)
+- [ ] [Fix a dupe with blueprints refunding air as something else in a failed recipe](https://github.com/Creators-of-Create/Create/pull/10896)
