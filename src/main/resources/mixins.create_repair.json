@@ -89,6 +89,8 @@
     "bug_fixes.interaction_range.TrainRelocationPacketMixin",
     "bug_fixes.lost_capabilities.DepotMountedStorageMixin",
     "bug_fixes.lost_capabilities.ItemSlotsMixin",
+    "bug_fixes.redstone_misreading.NixieTubeBlockMixin",
+    "bug_fixes.redstone_misreading.RedstoneLinkBlockMixin",
     "crash_fixes.CatnipServicesMixin",
     "crash_fixes.CTrainsMixin",
     "crash_fixes.DisplayLinkPeripheralMixin",

@@ -1,5 +1,5 @@
 # Create Repair's Big List of Backports
-This is a list of bug fixes, crash fixes, recipes, visuals, tweaks, optimizations, and dupe fixes that Create Repair has backported.  
+This is a list of bug fixes, crash fixes, recipes, visuals, tweaks, optimizations, and exploit fixes that Create Repair has backported or otherwise fixed.  
 Fixes marked with [FM] require either Mixinbooster (recommended) or Sinytra Connector to be (fully) fixed on Forge.  
 Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 
@@ -18,6 +18,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix hand crank rotation visuals](https://github.com/Creators-of-Create/Create/pull/8828) (Thanks, nopeless!)
 - [x] [Use getOnPos instead of blockPosition for turntable](https://github.com/Creators-of-Create/Create/commit/04d39f715bfca4888a68992fd0a580e7c5303b0e) (Thanks, IThundxr!)
 - [ ] [Fix seat position of fish & train hat of Cod](https://github.com/Creators-of-Create/Create/pull/10143) (Thanks, JensenJ!)
+- [x] [Respect macOS's interfaceScale for the Xaero's Train Map](https://github.com/Creators-of-Create/Create/pull/9736) (Thanks, SoprachevAK!)
 
 ## Recipe Tweaks
 - [x] [Adjust the Clay crushing recipe to always give 4 clay balls](https://github.com/Creators-of-Create/Create/commit/2533d6933eed770f6d91de53c8f67b8a9633d24c) (Thanks, IThundxr!)
@@ -48,7 +49,6 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix Steam Boilers not accepting water](https://github.com/Creators-of-Create/Create/pull/9813) (Thanks, techno-sam!)
 - [x] [Fix the bottomless fluid threshold being over by 1](https://github.com/Creators-of-Create/Create/commit/ecbb4f20db4cd5224416b6415d384363af288543) (Thanks, IThundxr!)
 - [x] [Fix the Mechanical Mixer continuing to Mix when power is cut](https://github.com/Creators-of-Create/Create/issues/6249) (Thanks, AyOhEe and IThundxr!)
-- [x] [Respect macOS's interfaceScale for the Xaero's Train Map](https://github.com/Creators-of-Create/Create/pull/9736) (Thanks, SoprachevAK!)
 - [x] [Fix conveyors losing items when they are unloaded](https://github.com/Creators-of-Create/Create/issues/9882) (Thanks, Apertyotis!)
 - [x] [Fix toolboxes deleting items when reloaded](https://github.com/Creators-of-Create/Create/pull/9757) (Thanks, katietheqt)
 - [x] [Fix incorrect rendering in the Wrench Rotation Menu with non-BlockEntity blocks, leading to those blocks not being rotateable](https://github.com/Creators-of-Create/Create/issues/9608) (Thanks, IThundxr!)
@@ -66,6 +66,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix desk bell staying powered when unloaded](https://github.com/Creators-of-Create/Create/pull/10151) (Thanks, JensenJ!)
 - [ ] [Fix pasting coords with spaces into the shift-accessed schematic input screen](https://github.com/Creators-of-Create/Create/pull/10696) (Thanks, TheLivan!)
 - [ ] [Fix high-speed belt funnel insertions into vaults not blocking properly](https://github.com/Creators-of-Create/Create/pull/9891) (Thanks, Apertyotis!)
+- [ ] [Fix nixie tubes and redstone links reading redstone signals from incorrect directions](https://github.com/Creators-of-Create/Create/issues/8734) (Thanks, IThundxr!)
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
 
 ## Crashes Fixed
