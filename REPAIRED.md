@@ -67,6 +67,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix pasting coords with spaces into the shift-accessed schematic input screen](https://github.com/Creators-of-Create/Create/pull/10696) (Thanks, TheLivan!)
 - [ ] [Fix high-speed belt funnel insertions into vaults not blocking properly](https://github.com/Creators-of-Create/Create/pull/9891) (Thanks, Apertyotis!)
 - [ ] [Fix nixie tubes and redstone links reading redstone signals from incorrect directions](https://github.com/Creators-of-Create/Create/issues/8734) (Thanks, IThundxr!)
+- [ ] [Fix filters losing non-filter nbt data when closing an empty filter](https://github.com/Creators-of-Create/Create/issues/5017)
 - [ ] Fix clipboard losing non-clipboard nbt data when closing an empty clipboard
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
 
