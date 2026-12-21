@@ -1,4 +1,4 @@
-package ch.voidlee.repair.mixin.bug_fixes;
+package ch.voidlee.repair.mixin.bug_fixes.strict_requirements;
 
 import ch.voidlee.repair.implementation.RepairItemRequirement;
 import com.simibubi.create.AllBlocks;

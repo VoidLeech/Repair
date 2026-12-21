@@ -108,3 +108,4 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix a dupe in galosphere slab recycling](https://github.com/Creators-of-Create/Create/issues/10546)
 - [ ] [Fix a dupe with blueprints refunding air as something else in a failed recipe](https://github.com/Creators-of-Create/Create/pull/10896)
 - [ ] [Fix arbitrary nbt on clipboards from schematicannons](https://github.com/Creators-of-Create/Create/issues/10733)
+- [ ] [Fix nearly arbitrary nbt on filters from schematicannons](https://github.com/Creators-of-Create/Create/pull/10844)
