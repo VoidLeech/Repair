@@ -67,7 +67,7 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [ ] [Fix pasting coords with spaces into the shift-accessed schematic input screen](https://github.com/Creators-of-Create/Create/pull/10696) (Thanks, TheLivan!)
 - [ ] [Fix high-speed belt funnel insertions into vaults not blocking properly](https://github.com/Creators-of-Create/Create/pull/9891) (Thanks, Apertyotis!)
 - [ ] [Fix nixie tubes and redstone links reading redstone signals from incorrect directions](https://github.com/Creators-of-Create/Create/issues/8734) (Thanks, IThundxr!)
-- [ ] [Fix clipboard losing non-clipboard nbt data when closing an empty clipboard]
+- [ ] Fix clipboard losing non-clipboard nbt data when closing an empty clipboard
 - [x] [PORTING-LIB] [Fix reach attribute helpers having significantly different (lower reach) behaviour from Forge](https://github.com/Fabricators-of-Create/Porting-Lib/pull/198)
 
 ## Crashes Fixed
@@ -106,3 +106,4 @@ Unticked checkboxes indicate the issue is fixed in dev but not released yet.
 - [x] [Fix a dupe with the Deployer](https://github.com/Creators-of-Create/Create/commit/dd133f667969870dd6e9b96395097ac93cd91ced) (Thanks, IThundxr!)
 - [ ] [Fix a dupe in galosphere slab recycling](https://github.com/Creators-of-Create/Create/issues/10546)
 - [ ] [Fix a dupe with blueprints refunding air as something else in a failed recipe](https://github.com/Creators-of-Create/Create/pull/10896)
+- [ ] [Fix arbitrary nbt on clipboards from schematicannons](https://github.com/Creators-of-Create/Create/issues/10733)
