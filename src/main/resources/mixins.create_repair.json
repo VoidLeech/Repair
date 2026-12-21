@@ -119,6 +119,7 @@
     "client.CreateMainMenuScreenMixin",
     "client.OptionsMixin",
     "client.accessor.RabbitModelAccessor",
+    "client.bug_fixes.ClipboardScreenMixin",
     "client.bug_fixes.CopycatModelMixin",
     "client.bug_fixes.RadialWrenchMenuMixin",
     "client.bug_fixes.ScheduleScreenMixin",
